@@ -32,7 +32,13 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/terminal-card.svg" width="92%" alt="Ramji Patel Terminal Profile"/>
+  <img src="./assets/terminal-card.svg" width="94%" alt="Ramji Patel Terminal Profile"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/architecture-map.svg" width="100%" alt="Live System Architecture"/>
 </div>
 
 <br/>
@@ -106,7 +112,13 @@
   <img src="./assets/wave-divider.svg" width="100%" alt="Divider"/>
 </div>
 
-## 📊 Live GitHub Telemetry
+## 🏆 Trophies & Live GitHub Telemetry
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ramjipatel-tech&theme=tokyonight&no-bg=true&no-frame=true&column=6&margin-w=10" width="95%" alt="GitHub Trophies" />
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ramjipatel-tech&show_icons=true&hide_border=true&bg_color=0B0E1A&title_color=00E5FF&icon_color=C59BFF&text_color=D4D8F0&ring_color=00E5FF" height="175" alt="Ramji Patel GitHub Stats" />
