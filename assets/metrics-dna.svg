@@ -1,0 +1,46 @@
+<svg width="1200" height="170" viewBox="0 0 1200 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="6" width="1180" height="158" rx="18" fill="#0B0E1A" stroke="rgba(0, 229, 255, 0.28)" stroke-width="1.5"/>
+  <text x="36" y="38" fill="#00E5FF" font-family="'Fira Code', monospace" font-size="12.5" font-weight="600" letter-spacing="1.4">
+    ENGINEERING PILLARS &amp; SYSTEM ARCHITECTURE
+  </text>
+
+  <!-- Pillar 1 -->
+  <g transform="translate(36, 58)">
+    <text x="0" y="14" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">Full-Stack Web (MERN / Next.js)</text>
+    <text x="515" y="14" text-anchor="end" fill="#00E5FF" font-family="'Fira Code', monospace" font-size="12.5">95%</text>
+    <rect x="0" y="24" width="515" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="0" y="24" width="489" height="8" rx="4" fill="#00E5FF">
+      <animate attributeName="width" from="0" to="489" dur="1.4s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Pillar 2 -->
+  <g transform="translate(640, 58)">
+    <text x="0" y="14" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">Cross-Platform Mobile (Flutter / Dart)</text>
+    <text x="515" y="14" text-anchor="end" fill="#C59BFF" font-family="'Fira Code', monospace" font-size="12.5">92%</text>
+    <rect x="0" y="24" width="515" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="0" y="24" width="474" height="8" rx="4" fill="#C59BFF">
+      <animate attributeName="width" from="0" to="474" dur="1.6s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Pillar 3 -->
+  <g transform="translate(36, 108)">
+    <text x="0" y="14" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">Backend APIs &amp; Automation (FastAPI / Python)</text>
+    <text x="515" y="14" text-anchor="end" fill="#00FF9D" font-family="'Fira Code', monospace" font-size="12.5">94%</text>
+    <rect x="0" y="24" width="515" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="0" y="24" width="484" height="8" rx="4" fill="#00FF9D">
+      <animate attributeName="width" from="0" to="484" dur="1.8s" fill="freeze"/>
+    </rect>
+  </g>
+
+  <!-- Pillar 4 -->
+  <g transform="translate(640, 108)">
+    <text x="0" y="14" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="600">Agentic AI &amp; Cloud SaaS Infrastructure</text>
+    <text x="515" y="14" text-anchor="end" fill="#F9A8D4" font-family="'Fira Code', monospace" font-size="12.5">90%</text>
+    <rect x="0" y="24" width="515" height="8" rx="4" fill="rgba(255,255,255,0.07)"/>
+    <rect x="0" y="24" width="463" height="8" rx="4" fill="#F9A8D4">
+      <animate attributeName="width" from="0" to="463" dur="2s" fill="freeze"/>
+    </rect>
+  </g>
+</svg>

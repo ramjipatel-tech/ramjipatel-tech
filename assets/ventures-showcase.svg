@@ -1,0 +1,76 @@
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0E1A"/>
+      <stop offset="100%" stop-color="#11172B"/>
+    </linearGradient>
+    <linearGradient id="cyanStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7F00FF" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="purpleStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7F00FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#FF3CAC" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Zyvionex Technologies -->
+  <g transform="translate(10, 10)">
+    <rect x="0" y="0" width="578" height="230" rx="18" fill="url(#cardBg)" stroke="url(#cyanStroke)" stroke-width="1.5"/>
+    <rect x="24" y="24" width="142" height="26" rx="13" fill="rgba(0, 229, 255, 0.1)" stroke="rgba(0, 229, 255, 0.35)"/>
+    <circle cx="38" cy="37" r="4" fill="#00FF9D">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="50" y="41" fill="#A5F3FC" font-family="'Fira Code', monospace" font-size="11" font-weight="600">FOUNDER &amp; CEO</text>
+
+    <text x="24" y="88" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="26" font-weight="700">
+      Zyvionex Technologies
+    </text>
+    <text x="24" y="120" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="14.5">
+      Building scalable SaaS platforms, business billing infra,
+    </text>
+    <text x="24" y="142" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="14.5">
+      and AI-powered web &amp; mobile products from Jaipur, India.
+    </text>
+
+    <!-- Tags -->
+    <rect x="24" y="176" width="84" height="26" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="66" y="193" text-anchor="middle" fill="#7DD3FC" font-family="'Fira Code', monospace" font-size="11.5">Cloud SaaS</text>
+
+    <rect x="118" y="176" width="94" height="26" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="165" y="193" text-anchor="middle" fill="#C59BFF" font-family="'Fira Code', monospace" font-size="11.5">Agentic AI</text>
+
+    <rect x="222" y="176" width="108" height="26" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="276" y="193" text-anchor="middle" fill="#6EE7B7" font-family="'Fira Code', monospace" font-size="11.5">Zyvionex.com</text>
+  </g>
+
+  <!-- Card 2: ShantiSetu Ecosystem -->
+  <g transform="translate(612, 10)">
+    <rect x="0" y="0" width="578" height="230" rx="18" fill="url(#cardBg)" stroke="url(#purpleStroke)" stroke-width="1.5"/>
+    <rect x="24" y="24" width="154" height="26" rx="13" fill="rgba(197, 155, 255, 0.12)" stroke="rgba(197, 155, 255, 0.4)"/>
+    <circle cx="38" cy="37" r="4" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="50" y="41" fill="#E9D5FF" font-family="'Fira Code', monospace" font-size="11" font-weight="600">ACTIVE ECOSYSTEM</text>
+
+    <text x="24" y="88" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="26" font-weight="700">
+      ShantiSetu Ecosystem
+    </text>
+    <text x="24" y="120" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="14.5">
+      Interconnected digital ecosystem engineered for hyperlocal
+    </text>
+    <text x="24" y="142" fill="#94A3B8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="14.5">
+      commerce, real-time workflows, and seamless mobile UX.
+    </text>
+
+    <!-- Tags -->
+    <rect x="24" y="176" width="76" height="26" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="62" y="193" text-anchor="middle" fill="#7DD3FC" font-family="'Fira Code', monospace" font-size="11.5">Flutter</text>
+
+    <rect x="110" y="176" width="96" height="26" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="158" y="193" text-anchor="middle" fill="#C59BFF" font-family="'Fira Code', monospace" font-size="11.5">MERN Stack</text>
+
+    <rect x="216" y="176" width="84" height="26" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="258" y="193" text-anchor="middle" fill="#F9A8D4" font-family="'Fira Code', monospace" font-size="11.5">FastAPI</text>
+  </g>
+</svg>
