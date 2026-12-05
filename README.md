@@ -112,23 +112,11 @@
   <img src="./assets/wave-divider.svg" width="100%" alt="Divider"/>
 </div>
 
-## 🏆 Trophies & Live GitHub Telemetry
+## 📊 Live GitHub Telemetry
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ramjipatel-tech&theme=tokyonight&no-bg=true&no-frame=true&column=6&margin-w=10" width="95%" alt="GitHub Trophies" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ramjipatel-tech&show_icons=true&hide_border=true&bg_color=0B0E1A&title_color=00E5FF&icon_color=C59BFF&text_color=D4D8F0&ring_color=00E5FF" height="175" alt="Ramji Patel GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramjipatel-tech&hide_border=true&background=0B0E1A&stroke=7F00FF&ring=00E5FF&fire=00FF9D&currStreakLabel=00E5FF&sideLabels=D4D8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8C96B8" height="175" alt="Ramji Patel GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ramjipatel-tech&bg_color=0B0E1A&color=00E5FF&line=7F00FF&point=00FF9D&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+  <img src="./assets/github-telemetry.svg" height="195" alt="Ramji Patel Engineering Telemetry" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramjipatel-tech&hide_border=true&background=0B0E1A&stroke=7F00FF&ring=00E5FF&fire=00FF9D&currStreakLabel=00E5FF&sideLabels=D4D8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8C96B8" height="195" alt="Ramji Patel GitHub Streak" />
 </div>
 
 <br/>
