@@ -1,0 +1,46 @@
+<svg width="1200" height="165" viewBox="0 0 1200 165" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="6" width="1180" height="153" rx="18" fill="#090C18" stroke="rgba(0, 229, 255, 0.3)" stroke-width="1.5"/>
+  <text x="36" y="34" fill="#00E5FF" font-family="'Fira Code', monospace" font-size="12" font-weight="600" letter-spacing="1.4">
+    VERIFIED MILESTONES &amp; BUILDER BADGES
+  </text>
+
+  <!-- Badge 1 -->
+  <g transform="translate(36, 48)">
+    <rect x="0" y="0" width="212" height="92" rx="14" fill="#10152A" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="1.4"/>
+    <text x="106" y="34" text-anchor="middle" font-size="22">🏢</text>
+    <text x="106" y="58" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">FOUNDER &amp; CEO</text>
+    <text x="106" y="76" text-anchor="middle" fill="#00E5FF" font-family="'Fira Code', monospace" font-size="11">Zyvionex Tech</text>
+  </g>
+
+  <!-- Badge 2 -->
+  <g transform="translate(264, 48)">
+    <rect x="0" y="0" width="212" height="92" rx="14" fill="#10152A" stroke="#7F00FF" stroke-opacity="0.7" stroke-width="1.4"/>
+    <text x="106" y="34" text-anchor="middle" font-size="22">🌐</text>
+    <text x="106" y="58" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">ECOSYSTEM LEAD</text>
+    <text x="106" y="76" text-anchor="middle" fill="#C59BFF" font-family="'Fira Code', monospace" font-size="11">ShantiSetu</text>
+  </g>
+
+  <!-- Badge 3 -->
+  <g transform="translate(492, 48)">
+    <rect x="0" y="0" width="212" height="92" rx="14" fill="#10152A" stroke="#00FF9D" stroke-opacity="0.6" stroke-width="1.4"/>
+    <text x="106" y="34" text-anchor="middle" font-size="22">🚀</text>
+    <text x="106" y="58" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">20+ PRODUCTS</text>
+    <text x="106" y="76" text-anchor="middle" fill="#6EE7B7" font-family="'Fira Code', monospace" font-size="11">Shipped &amp; Built</text>
+  </g>
+
+  <!-- Badge 4 -->
+  <g transform="translate(720, 48)">
+    <rect x="0" y="0" width="212" height="92" rx="14" fill="#10152A" stroke="#FF3CAC" stroke-opacity="0.6" stroke-width="1.4"/>
+    <text x="106" y="34" text-anchor="middle" font-size="22">🤖</text>
+    <text x="106" y="58" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">AGENTIC AI</text>
+    <text x="106" y="76" text-anchor="middle" fill="#F9A8D4" font-family="'Fira Code', monospace" font-size="11">Automation &amp; Bots</text>
+  </g>
+
+  <!-- Badge 5 -->
+  <g transform="translate(948, 48)">
+    <rect x="0" y="0" width="216" height="92" rx="14" fill="#10152A" stroke="#FDE047" stroke-opacity="0.6" stroke-width="1.4"/>
+    <text x="108" y="34" text-anchor="middle" font-size="22">🎓</text>
+    <text x="108" y="58" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13.5" font-weight="700">B.TECH CSE</text>
+    <text x="108" y="76" text-anchor="middle" fill="#FDE68A" font-family="'Fira Code', monospace" font-size="11">VGU • Jaipur</text>
+  </g>
+</svg>

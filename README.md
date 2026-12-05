@@ -112,7 +112,19 @@
   <img src="./assets/wave-divider.svg" width="100%" alt="Divider"/>
 </div>
 
-## 📊 Live GitHub Telemetry
+<div align="center">
+  <img src="./assets/neural-quote.svg" width="100%" alt="Founder Manifesto"/>
+</div>
+
+<br/>
+
+## 🏆 Builder Milestones &amp; Live GitHub Telemetry
+
+<div align="center">
+  <img src="./assets/achievements-hud.svg" width="100%" alt="Builder Milestones"/>
+</div>
+
+<br/>
 
 <div align="center">
   <img src="./assets/github-telemetry.svg" height="195" alt="Ramji Patel Engineering Telemetry" />

@@ -1,0 +1,41 @@
+<svg width="1200" height="150" viewBox="0 0 1200 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nqBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060812"/>
+      <stop offset="50%" stop-color="#120B29"/>
+      <stop offset="100%" stop-color="#051422"/>
+    </linearGradient>
+    <linearGradient id="nqStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#FF3CAC" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7F00FF" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="10" y="6" width="1180" height="138" rx="18" fill="url(#nqBg)" stroke="url(#nqStroke)" stroke-width="1.5"/>
+
+  <!-- Left Animated Radar / Sonar -->
+  <g transform="translate(82, 75)">
+    <circle cx="0" cy="0" r="42" stroke="rgba(0,229,255,0.22)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="28" stroke="rgba(0,229,255,0.3)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="14" stroke="rgba(197,155,255,0.45)" stroke-width="1"/>
+    <line x1="0" y1="0" x2="42" y2="0" stroke="#00E5FF" stroke-width="2">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3.5s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="0" cy="0" r="4" fill="#00FF9D"/>
+  </g>
+
+  <!-- Quote Text -->
+  <text x="155" y="54" fill="#00E5FF" font-family="'Fira Code', monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">
+    FOUNDER'S MANIFESTO // SIGNAL LOCKED
+  </text>
+  <text x="155" y="88" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="22" font-weight="700" letter-spacing="0.4">
+    "I don't just write code — I architect ecosystems that scale from zero to impact."
+  </text>
+
+  <!-- Animated Pulse Wave -->
+  <path d="M 155 116 L 460 116 L 474 102 L 488 128 L 502 108 L 514 116 L 1140 116" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.5" fill="none"/>
+  <circle r="3.5" fill="#00FF9D">
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M 155 116 L 460 116 L 474 102 L 488 128 L 502 108 L 514 116 L 1140 116"/>
+  </circle>
+</svg>
