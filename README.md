@@ -61,20 +61,16 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✨ <a href="https://github.com/ramjipatel-tech/animated-ascii-portrait-gift">animated-ascii-portrait-gift</a></h3>
-      <p>Turn any photo, name, heartfelt message, and song into a living, glowing ASCII portrait inside a cinematic interactive frame.</p>
-      <img src="https://img.shields.io/badge/JavaScript-Interactive_UI-7F00FF?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/ramjipatel-tech/Dlonder">Dlonder</a></h3>
-      <p>High-speed Python automation utility engineered for streamlined media &amp; developer workflows.</p>
-      <img src="https://img.shields.io/badge/Python-Automation-00E5FF?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="./assets/featured-repos.svg" width="100%" alt="Featured Public Builds"/>
+  <br/><br/>
+  <a href="https://github.com/ramjipatel-tech/animated-ascii-portrait-gift">
+    <img src="https://img.shields.io/badge/Explore-animated--ascii--portrait--gift-7F00FF?style=for-the-badge&logo=github&logoColor=white" alt="ASCII Portrait Repo"/>
+  </a>
+  <a href="https://github.com/ramjipatel-tech/Dlonder">
+    <img src="https://img.shields.io/badge/Explore-Dlonder-00E5FF?style=for-the-badge&logo=github&logoColor=white" alt="Dlonder Repo"/>
+  </a>
+</div>
 
 <br/>
 

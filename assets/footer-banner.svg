@@ -1,21 +1,39 @@
-<svg width="1200" height="110" viewBox="0 0 1200 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="140" viewBox="0 0 1200 140" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06060F"/>
-      <stop offset="50%" stop-color="#130B2C"/>
+      <stop offset="0%" stop-color="#05060E"/>
+      <stop offset="50%" stop-color="#140B2E"/>
       <stop offset="100%" stop-color="#051726"/>
     </linearGradient>
     <linearGradient id="footStroke" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#7F00FF"/>
       <stop offset="50%" stop-color="#00E5FF"/>
-      <stop offset="100%" stop-color="#7F00FF"/>
+      <stop offset="100%" stop-color="#FF3CAC"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="1196" height="106" rx="16" fill="url(#footGrad)" stroke="url(#footStroke)" stroke-opacity="0.5" stroke-width="1.5"/>
-  <text x="600" y="50" text-anchor="middle" fill="#E2E8F0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="16" font-weight="600" letter-spacing="1.2">
-    ⚡ Build. Deploy. Learn. Scale.
+  <rect x="2" y="2" width="1196" height="136" rx="18" fill="url(#footGrad)" stroke="url(#footStroke)" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Animated Star Particles -->
+  <circle cx="95" cy="36" r="2" fill="#00E5FF">
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1110" cy="42" r="2.5" fill="#C59BFF">
+    <animate attributeName="opacity" values="1;0.2;1" dur="3.1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="190" cy="105" r="2" fill="#00FF9D">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="100" r="2" fill="#FF3CAC">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="600" y="54" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="20" font-weight="700" letter-spacing="1.4">
+    ⚡ LET'S BUILD SOMETHING EXTRAORDINARY
   </text>
-  <text x="600" y="76" text-anchor="middle" fill="#8C96B8" font-family="'Fira Code', monospace" font-size="12.5">
+  <text x="600" y="84" text-anchor="middle" fill="#00E5FF" font-family="'Fira Code', monospace" font-size="13" letter-spacing="1.1">
+    BUILD. DEPLOY. LEARN. SCALE.
+  </text>
+  <text x="600" y="110" text-anchor="middle" fill="#8C96B8" font-family="'Fira Code', monospace" font-size="12">
     Ramji Patel • Founder &amp; CEO @ Zyvionex Technologies • Jaipur, India
   </text>
 </svg>
