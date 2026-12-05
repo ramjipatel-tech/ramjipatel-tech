@@ -1,0 +1,113 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06060F"/>
+      <stop offset="50%" stop-color="#110A26"/>
+      <stop offset="100%" stop-color="#051726"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF">
+        <animate attributeName="stop-color" values="#FFFFFF;#00E5FF;#C59BFF;#FFFFFF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#C59BFF;#FFFFFF;#00E5FF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#C59BFF">
+        <animate attributeName="stop-color" values="#C59BFF;#FFFFFF;#00E5FF;#C59BFF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7F00FF" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7F00FF" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(0, 229, 255, 0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Card -->
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#grid)"/>
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="180" cy="70" r="140" fill="#7F00FF" opacity="0.14">
+    <animate attributeName="r" values="130;155;130" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="250" r="160" fill="#00E5FF" opacity="0.11">
+    <animate attributeName="r" values="150;175;150" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Sweeping Light Beam -->
+  <rect x="-300" y="0" width="260" height="320" fill="url(#sweepGrad)" transform="skewX(-20)">
+    <animate attributeName="x" values="-350;1450" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Animated Constellation Nodes -->
+  <g opacity="0.65">
+    <line x1="88" y1="84" x2="175" y2="128" stroke="#00E5FF" stroke-opacity="0.25" stroke-width="1.2"/>
+    <line x1="175" y1="128" x2="122" y2="224" stroke="#7F00FF" stroke-opacity="0.3" stroke-width="1.2"/>
+    <line x1="1030" y1="78" x2="1105" y2="142" stroke="#00E5FF" stroke-opacity="0.25" stroke-width="1.2"/>
+    <line x1="1105" y1="142" x2="1042" y2="232" stroke="#7F00FF" stroke-opacity="0.3" stroke-width="1.2"/>
+
+    <circle cx="88" cy="84" r="3.5" fill="#00E5FF">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="175" cy="128" r="2.5" fill="#C59BFF">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="122" cy="224" r="3" fill="#00E5FF">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1030" cy="78" r="3" fill="#C59BFF">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1105" cy="142" r="4" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1042" cy="232" r="2.5" fill="#00E5FF">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="4.1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Live Status Pill -->
+  <g transform="translate(415, 48)">
+    <rect x="0" y="0" width="370" height="32" rx="16" fill="rgba(0, 229, 255, 0.08)" stroke="rgba(0, 229, 255, 0.35)" stroke-width="1"/>
+    <circle cx="22" cy="16" r="4.5" fill="#00FF9D">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="21" fill="#A8F5FF" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="12.5" font-weight="600" letter-spacing="1.4">
+      BUILDING SHANTISETU ECOSYSTEM • JAIPUR, IN
+    </text>
+  </g>
+
+  <!-- Main Name -->
+  <text x="600" y="162" text-anchor="middle" fill="url(#titleGrad)" filter="url(#glow)" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="68" font-weight="800" letter-spacing="6">
+    RAMJI PATEL
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="208" text-anchor="middle" fill="#D4D8F0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18.5" font-weight="500" letter-spacing="2.8">
+    FOUNDER &amp; CEO @ ZYVIONEX TECHNOLOGIES  •  FULL-STACK PRODUCT BUILDER
+  </text>
+
+  <!-- Bottom Accent Line -->
+  <rect x="340" y="236" width="520" height="2" rx="1" fill="url(#borderGrad)">
+    <animate attributeName="width" values="420;560;420" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="390;320;390" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Mini Tech Pills -->
+  <text x="600" y="274" text-anchor="middle" fill="#8C96B8" font-family="'Fira Code', monospace" font-size="13.5" letter-spacing="1.2">
+    MERN  •  FLUTTER  •  NEXT.JS  •  FASTAPI  •  AGENTIC AI  •  CLOUD SAAS
+  </text>
+</svg>

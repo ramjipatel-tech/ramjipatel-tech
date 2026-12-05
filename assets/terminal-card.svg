@@ -1,0 +1,49 @@
+<svg width="920" height="300" viewBox="0 0 920 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7F00FF" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#7F00FF" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="917" height="297" rx="14" fill="#0B0E18" stroke="url(#termBorder)" stroke-width="1.5"/>
+  <!-- Title Bar -->
+  <path d="M 2 15 Q 2 2 15 2 L 905 2 Q 918 2 918 15 L 918 38 L 2 38 Z" fill="#13182A"/>
+  <circle cx="24" cy="20" r="6" fill="#FF5F56"/>
+  <circle cx="44" cy="20" r="6" fill="#FFBD2E"/>
+  <circle cx="64" cy="20" r="6" fill="#27C93F"/>
+  <text x="460" y="24" text-anchor="middle" fill="#7C88B0" font-family="'Fira Code', monospace" font-size="12.5">
+    ramji@zyvionex:~/profile — about.json
+  </text>
+
+  <!-- JSON Content -->
+  <g font-family="'Fira Code', 'Consolas', monospace" font-size="14.5">
+    <text x="28" y="68" fill="#00E5FF">$</text>
+    <text x="46" y="68" fill="#E2E8F0">cat ramji_patel.json</text>
+
+    <text x="28" y="96" fill="#64748B">{</text>
+    <text x="48" y="120" fill="#C59BFF">"role"</text><text x="115" y="120" fill="#94A3B8">:</text>
+    <text x="132" y="120" fill="#7DD3FC">"Founder &amp; CEO @ Zyvionex Technologies"</text><text x="478" y="120" fill="#94A3B8">,</text>
+
+    <text x="48" y="144" fill="#C59BFF">"building"</text><text x="150" y="144" fill="#94A3B8">:</text>
+    <text x="166" y="144" fill="#A7F3D0">"ShantiSetu Ecosystem &amp; SaaS Products"</text><text x="502" y="144" fill="#94A3B8">,</text>
+
+    <text x="48" y="168" fill="#C59BFF">"education"</text><text x="160" y="168" fill="#94A3B8">:</text>
+    <text x="176" y="168" fill="#FDE68A">"B.Tech CSE @ VGU, Jaipur, India"</text><text x="462" y="168" fill="#94A3B8">,</text>
+
+    <text x="48" y="192" fill="#C59BFF">"core_stack"</text><text x="168" y="192" fill="#94A3B8">:</text>
+    <text x="184" y="192" fill="#F9A8D4">["MERN", "Flutter", "Next.js", "FastAPI", "Agentic AI"]</text><text x="688" y="192" fill="#94A3B8">,</text>
+
+    <text x="48" y="216" fill="#C59BFF">"mindset"</text><text x="142" y="216" fill="#94A3B8">:</text>
+    <text x="158" y="216" fill="#7DD3FC">"Build. Deploy. Learn. Scale. 🚀"</text>
+    <text x="28" y="240" fill="#64748B">}</text>
+
+    <!-- Blinking Prompt -->
+    <text x="28" y="272" fill="#00E5FF">$</text>
+    <text x="46" y="272" fill="#94A3B8">status --ready</text>
+    <rect x="178" y="258" width="9" height="17" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
